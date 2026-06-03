@@ -1,0 +1,404 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+VIC+Guides&family=Playwrite+GB+S+Guides:ital@0;1&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  /* letter-spacing: 1px; */
+}
+
+#body{
+  /* background-color: rgb(255, 226, 244); */
+  height: 100vh;
+  background: linear-gradient(to left, #f379b65b, #b8548b6c), url('./assets/icons/bg-3.jpg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.logo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playwrite GB S Guides", cursive;
+  font-weight: 700;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  /* height: 80px; */
+  
+}
+.logo h1{
+  font-size: 2rem;
+  color: rgb(153, 59, 114);
+}
+
+.logo img{
+  width: 60px;
+  transform: rotate(10deg);
+}
+
+.carrosel{
+  display: flex;
+  flex-direction: row;
+  /* background-color: rgb(255, 226, 244); */
+  /* height: 100%; */
+  gap: 20px;
+  /* align-items: center; */
+  justify-content: center;
+}
+
+.card{
+  /* margin-top: 20px; */
+  padding: 10px;
+  width: 380px;
+  height: 550px;
+  background: white ;
+  border: 1px solid rgba(87, 87, 87, 0.1);
+  box-shadow: 1px 2px 8px 4px rgba(0,0,0,.1);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  /* border-radius: 20px 1px; */
+}
+.card-1{
+  background: rgb(228, 226, 231);
+}
+.card-2{
+  background: rgb(250, 230, 206);
+}
+.card-3{
+  background: rgb(214, 252, 204);
+}
+
+.card-header{
+  background-color: rgba(200, 198, 204, 0.322); 
+  padding: 5px 10px;
+  /* max-height: 100px;
+  min-height: 100px; */
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  /* justify-content: space-between; */
+  /* text-transform: uppercase; */
+  border-radius: 18px 1px;
+  /* border: 1px solid rgba(0, 0, 0, 0.034); */
+  /* box-shadow: 1px 1px 5px 2px rgba(0,0,0,.1); */
+}
+
+.card-header img{
+  width: 40px;
+  position: relative;
+  filter: contrast(.9) opacity(.8);
+}
+
+.card-header h3{
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-family: "Playwrite AU VIC Guides", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.card-1 h3{
+  color: rgb(104, 77, 122);
+}
+.card-2 h3{
+  color: rgb(122, 106, 77);
+}
+.card-3 h3{
+  color: rgb(84, 122, 77);
+}
+
+.card-menu{
+  /* background-color: red; */
+  height: 100%;
+  /* overflow-y: scroll; */
+}
+
+.category{
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.category-header{
+  /* background-color: red; */
+  padding: 5px;
+  border-radius: 20px;
+}
+
+.category-header span{
+  font-size: .9rem;
+  font-weight: 700;
+  font-family: "Playwrite GB S Guides", cursive;
+  font-style: normal;
+  color: rgb(109, 62, 35);
+
+}
+
+.card-1 .category-desc{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5px;
+}
+
+.card-3 .category-desc{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 5px;
+}
+
+.card-2 .category-desc{
+  background-color: rgba(173, 173, 173, 0.281);
+  border-radius: 5px;
+  border: 1px solid rgba(229, 233, 174, 0.486);
+  height: 110px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+}
+
+.card-2 .category-desc .item-img{
+  min-width: 80px;
+  min-height: 80px;
+  max-width: 80px;
+  max-height: 80px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-2 .category-desc .item-img img{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  object-fit: cover;
+  filter: contrast(1.2);
+}
+
+
+.card-2 .category-desc .item-desc{
+  /* background-color: red; */
+  width: 100%;
+  height: 100%;
+  padding-top: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.card-2 .category-desc .item-desc .select-sabor{
+  display: flex;
+  flex-direction: column;
+}
+.card-2 .category-desc .item-desc .select-sabor-header{
+  font-size: .7rem;
+  font-weight: 700;
+}
+
+.card-2 .category-desc .item-desc .select-sabor .tipo-sabor{
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+}
+
+.card-2 .category-desc .item-desc .select-sabor .tipo-sabor div{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid rgb(240, 240, 240);
+  background: grey;
+  cursor: pointer;
+}
+
+.select-qtd .quantidade{
+  display: flex;
+  flex-direction: row;
+}
+
+.select-qtd .quantidade .qtd-btn{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(136, 136, 136, 0.616);
+  background: rgba(230, 230, 230, 0.904);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.select-qtd .quantidade span{
+  font-size: .7rem;
+  font-weight: 700;
+  color: rgb(49, 49, 49);
+}
+
+.select-qtd .quantidade .qtd{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sabor-1{
+  background-color: rgb(255, 248, 214) !important;
+}
+.sabor-2{
+  background-color: rgb(133, 87, 57) !important;
+}
+.sabor-3{
+  background-color: rgb(255, 122, 122) !important;
+}
+.sabor-4{
+  background-color: rgb(195, 253, 163) !important;
+}
+
+.category-conteiner{
+  /* background-color: red; */
+  width: 120px;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  
+}
+
+.category-conteiner .container{
+  background: rgb(146, 112, 90);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-conteiner .container i {
+  font-size: .9rem;
+  cursor: pointer;
+}
+
+.category-conteiner .activ{
+  border: 3px solid rgb(224, 152, 19);
+}
+.category-conteiner .container.cont-1 i{
+  color: rgb(255, 255, 255);
+}
+
+.category-conteiner .container.cont-2 i{
+  color: rgb(255, 255, 255);
+}
+
+.card-1 .category-item{
+  width: 100%;
+  height: 110px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 5px;
+  border: 1px solid rgba(177, 177, 177, 0.651);
+  cursor: pointer;
+  overflow: hidden;
+  /* position: relative; */
+}
+
+.card-1 .category-item img{
+  /* position: relative; */
+  width: 100%;
+  height: 100%;
+  object-fit: scale-down;
+  z-index: -1;
+  filter: contrast(1.2);
+
+}
+
+.card-1 .category-desc .item-price{
+  /* position: relative; */
+  padding: 0px 5px;
+  background-color: rgba(92, 92, 92, 0.212);
+  top: 100%;
+  transform: translateY(-100%);
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  z-index: 1;
+}
+
+.card-1 .category-desc .item-price span{
+  font-size: .75rem;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+}
+
+.card-3 .category-item{
+  width: 100%;
+  height: 82px;
+  background-color: rgba(255, 255, 255, 0.63);
+  border-radius: 5px;
+  border: 1px solid rgba(202, 202, 202, 0.493);
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card-3 .category-item img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: grayscale(.4) contrast(2);
+}
+
+.card-3 .sale-detail{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+  font-family: "Playwrite GB S Guides", cursive;
+  font-style: normal;
+}
+
+.card-3 .sale-detail span{
+  font-size: .8rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: rgb(75, 74, 74);
+}
+
+.card-3 .sale-detail .detail{
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 5px;
+  border-bottom: 1px dashed rgba(0,0,0,.1);
+}
+.card-3 .detail h5{
+  font-size: .8rem;
+  font-weight: 700;
+  color: rgb(26, 65, 24);
+}
+.card-3 .detail span{
+  font-size: .75rem;
+  text-transform: capitalize !important;
+  font-weight: 400 !important;
+}
+
+.card-3 .sale-btn button{
+  width: 100%;
+  background-color: rgb(41, 117, 48);
+  padding: 10px;
+  cursor: pointer;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #fff;
+  border-radius: 20px;
+}

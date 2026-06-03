@@ -1,0 +1,91 @@
+{
+  "produtos": [
+    { 
+      "id": 1,
+       "categoria": "mini",
+       "item-categoria": [
+        {
+          "id-item":1,
+          "preco": 50.00,
+          "thumb": ""
+        },
+        {
+          "id-item":2,
+          "preco": 150.00,
+          "thumb": ""
+        },
+        {
+          "id-item":1,
+          "preco": 100.00,
+          "thumb": ""
+        }
+       ] 
+      }
+  ],
+
+  "pedido": [
+    { 
+      "id": 1
+    },
+    { 
+      "id": 2
+    }
+  ],
+
+  "sabor": [
+    { 
+      "id": 1, 
+      "tipo": "baunilha"
+    },
+    { 
+      "id": 2, 
+      "tipo": "chocolate"
+    },
+    { 
+      "id": 3, 
+      "tipo": "morango"
+    },
+    { 
+      "id": 4, 
+      "tipo": "menta"
+    }
+  ],
+
+  "recipiente": [
+    { 
+      "id": 1, 
+      "tipo": "copo"
+    },
+    { 
+      "id": 2, 
+      "tipo": "cone"
+    }
+  ],
+
+  "montagem": [
+    { 
+      "id": 1, 
+      "id-pedido": 1, 
+      "produto": [
+        {
+          "id-item": 1,
+          "id-sabor": 3,
+          "quantidade": 2,
+          "id-recipiente": 1
+        },
+        {
+          "id-item": 2,
+          "id-sabor": 1,
+          "quantidade": 3,
+          "id-recipiente": 2
+        },
+        {
+          "id-item": 3,
+          "id-sabor": 2,
+          "quantidade": 1,
+          "id-recipiente": 1
+        }
+      ]
+    }
+  ]
+}
