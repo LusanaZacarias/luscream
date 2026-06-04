@@ -1,26 +1,140 @@
 {
+
+  "categorias": [
+    {
+      "id": 1,
+      "desc": "Faça a sua escolha"
+    }
+  ],
+
   "produtos": [
     { 
       "id": 1,
-       "categoria": "mini",
-       "item-categoria": [
-        {
-          "id-item":1,
-          "preco": 50.00,
-          "thumb": ""
-        },
-        {
-          "id-item":2,
-          "preco": 150.00,
-          "thumb": ""
-        },
-        {
-          "id-item":1,
-          "preco": 100.00,
-          "thumb": ""
-        }
-       ] 
-      }
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 2,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 3,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    },
+    { 
+      "id": 4,
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 5,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 6,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    },
+    { 
+      "id": 7,
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 8,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 9,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    },
+    { 
+      "id": 10,
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 11,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 12,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    },
+    { 
+      "id": 13,
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 14,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 15,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    },
+    { 
+      "id": 16,
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 17,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 18,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    },
+    { 
+      "id": 19,
+      "categoria": 1,
+      "preco": 50.00,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 20,
+      "categoria": 1,
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-12.png"
+    },
+    { 
+      "id": 21,
+      "categoria": 1,
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-14.webp"
+    }
+        
   ],
 
   "pedido": [
@@ -35,19 +149,23 @@
   "sabor": [
     { 
       "id": 1, 
-      "tipo": "baunilha"
+      "tipo": "baunilha",
+      "cor": "#fff8d6"
     },
     { 
       "id": 2, 
-      "tipo": "chocolate"
+      "tipo": "chocolate",
+      "cor": "#855739"
     },
     { 
       "id": 3, 
-      "tipo": "morango"
+      "tipo": "morango",
+      "cor": "#ff7a7a"
     },
     { 
       "id": 4, 
-      "tipo": "menta"
+      "tipo": "menta",
+      "cor": "#c3fda3"
     }
   ],
 
@@ -64,28 +182,50 @@
 
   "montagem": [
     { 
-      "id": 1, 
-      "id-pedido": 1, 
-      "produto": [
-        {
-          "id-item": 1,
-          "id-sabor": 3,
-          "quantidade": 2,
-          "id-recipiente": 1
-        },
-        {
-          "id-item": 2,
-          "id-sabor": 1,
-          "quantidade": 3,
-          "id-recipiente": 2
-        },
-        {
-          "id-item": 3,
-          "id-sabor": 2,
-          "quantidade": 1,
-          "id-recipiente": 1
-        }
-      ]
+      "id": 1,
+      "idproduto": 1, 
+      "pedido": 1, 
+      "sabor": 3,
+      "quantidade": 1,
+      "recipiente": 1,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+
+    },
+    { 
+      "id": 2, 
+      "idproduto": 2,
+      "pedido": 1, 
+      "sabor": 3,
+      "quantidade": 1,
+      "recipiente": 1,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 2, 
+      "idproduto": 2,
+      "pedido": 1, 
+      "sabor": 3,
+      "quantidade": 1,
+      "recipiente": 1,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 2, 
+      "idproduto": 2,
+      "pedido": 1, 
+      "sabor": 3,
+      "quantidade": 1,
+      "recipiente": 1,
+      "thumb": "./src/assets/icons/srvt-1.avif"
+    },
+    { 
+      "id": 2, 
+      "idproduto": 2,
+      "pedido": 1, 
+      "sabor": 3,
+      "quantidade": 1,
+      "recipiente": 1,
+      "thumb": "./src/assets/icons/srvt-1.avif"
     }
   ]
 }

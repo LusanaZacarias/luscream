@@ -116,8 +116,9 @@
 .card-menu{
   /* background-color: red; */
   height: 100%;
-  /* overflow-y: scroll; */
+  overflow-y: scroll;
 }
+
 
 .category{
   display: flex;
@@ -182,7 +183,6 @@
   object-fit: cover;
   filter: contrast(1.2);
 }
-
 
 .card-2 .category-desc .item-desc{
   /* background-color: red; */
@@ -250,17 +250,17 @@
   justify-content: center;
 }
 
-.sabor-1{
-  background-color: rgb(255, 248, 214) !important;
+.baunilha{
+  background-color: #fff8d6 !important;
 }
-.sabor-2{
-  background-color: rgb(133, 87, 57) !important;
+.chocolate{
+  background-color: #855739 !important;
 }
-.sabor-3{
-  background-color: rgb(255, 122, 122) !important;
+.morango{
+  background-color: #ff7a7a !important;
 }
-.sabor-4{
-  background-color: rgb(195, 253, 163) !important;
+.menta{
+  background-color: #c3fda3 !important;
 }
 
 .category-conteiner{
@@ -326,7 +326,7 @@
 .card-1 .category-desc .item-price{
   /* position: relative; */
   padding: 0px 5px;
-  background-color: rgba(92, 92, 92, 0.212);
+  background-color: rgba(46, 92, 56, 0.897);
   top: 100%;
   transform: translateY(-100%);
   display: flex;
@@ -338,13 +338,14 @@
 .card-1 .category-desc .item-price span{
   font-size: .75rem;
   font-weight: 700;
-  color: rgb(255, 255, 255);
+  color: rgb(232, 233, 247);
+  font-family: "Playwrite GB S Guides", cursive;
 }
 
 .card-3 .category-item{
   width: 100%;
   height: 82px;
-  background-color: rgba(255, 255, 255, 0.63);
+  background-color: rgba(255, 255, 255);
   border-radius: 5px;
   border: 1px solid rgba(202, 202, 202, 0.493);
   cursor: pointer;
@@ -355,8 +356,9 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: grayscale(.4) contrast(2);
+  filter: grayscale(.4) contrast(2) ;
 }
+
 
 .card-3 .sale-detail{
   display: flex;
@@ -365,6 +367,7 @@
   margin-top: 10px;
   font-family: "Playwrite GB S Guides", cursive;
   font-style: normal;
+ 
 }
 
 .card-3 .sale-detail span{
@@ -385,11 +388,18 @@
   font-size: .8rem;
   font-weight: 700;
   color: rgb(26, 65, 24);
+
 }
 .card-3 .detail span{
   font-size: .75rem;
   text-transform: capitalize !important;
   font-weight: 400 !important;
+}
+
+.card-3 .sale-detail .detail .price{
+  font-size: 1rem;
+  font-weight: 700 !important;
+    
 }
 
 .card-3 .sale-btn button{
@@ -401,4 +411,28 @@
   font-weight: 700;
   color: #fff;
   border-radius: 20px;
+}
+
+/* 1. Largura da barra de rolagem */
+::-webkit-scrollbar {
+  width: 10px; /* Largura para scroll vertical */
+  height: 10px; /* Altura para scroll horizontal */
+}
+
+/* 2. O trilho (fundo da barra) */
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 1px;
+}
+
+/* 3. A alça (a parte que você arrasta) */
+::-webkit-scrollbar-thumb {
+  background: #706b6e4f;
+  border-radius: 8px;
+  border: 2px solid #f1f1f1; /* Cria um respiro entre a alça e o trilho */
+}
+
+/* 4. Efeito ao passar o mouse por cima da alça */
+::-webkit-scrollbar-thumb:hover {
+  background: #6e6e3ea9;
 }
