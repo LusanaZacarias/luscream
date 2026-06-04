@@ -16,6 +16,21 @@ function Sabores() {
           })
           .catch((err) => console.log(err))
       },[])
+
+      const [saborS, setSaborS] = useState([])
+      useEffect(() => {
+        fetch("http://localhost:5000/montagem", {
+          method: "GET",
+          headers: {
+            'Content-type': 'application/json'
+          }
+        })
+          .then((resp) => resp.json())
+          .then((data) => {
+            setSaborS(data)
+          })
+          .catch((err) => console.log(err))
+      },[])
     
     return (
         <div class="tipo-sabor">

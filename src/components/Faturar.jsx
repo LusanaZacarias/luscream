@@ -6,7 +6,7 @@ function Faturar() {
       <div class="card card-3">
         <div class="card-header">
           <img src="./src/assets/icons/ice-cream-van.png" alt="" />
-          <h3>Faturar</h3>
+          <h3>Fazer Pedido</h3>
         </div>
         <div class="card-menu">
           <div class="category c-1">

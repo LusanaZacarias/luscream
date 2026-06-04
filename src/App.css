@@ -252,9 +252,11 @@
 
 .baunilha{
   background-color: #fff8d6 !important;
+  border: 2px solid rgb(224, 152, 19) !important;
 }
 .chocolate{
   background-color: #855739 !important;
+  border: 2px solid rgb(224, 152, 19) !important;
 }
 .morango{
   background-color: #ff7a7a !important;
@@ -276,7 +278,7 @@
 }
 
 .category-conteiner .container{
-  background: rgb(146, 112, 90);
+  background: rgba(94, 45, 82, 0.589);
   border-radius: 50%;
   width: 35px;
   height: 35px;
@@ -311,15 +313,22 @@
   cursor: pointer;
   overflow: hidden;
   /* position: relative; */
+  transition: .5s;
 }
 
-.card-1 .category-item img{
-  /* position: relative; */
-  width: 100%;
-  height: 100%;
-  object-fit: scale-down;
-  z-index: -1;
-  filter: contrast(1.2);
+.card-1 .category-item:hover{
+    border: 2px solid rgba(182, 151, 16, 0.664);
+    transition: .5s;
+  }
+  
+  .card-1 .category-item img{
+    /* position: relative; */
+    width: 100%;
+    height: 100%;
+    object-fit: scale-down;
+    z-index: -1;
+    filter: contrast(1.2);
+    transition: .5s;
 
 }
 
@@ -356,7 +365,7 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: grayscale(.4) contrast(2) ;
+  filter: grayscale(.1) contrast(1.5) ;
 }
 
 
@@ -391,9 +400,9 @@
 
 }
 .card-3 .detail span{
-  font-size: .75rem;
+  font-size: .8rem;
   text-transform: capitalize !important;
-  font-weight: 400 !important;
+  font-weight: 700 !important;
 }
 
 .card-3 .sale-detail .detail .price{

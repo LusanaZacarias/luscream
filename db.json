@@ -11,13 +11,13 @@
     { 
       "id": 1,
       "categoria": 1,
-      "preco": 50.00,
+      "preco": 200.00,
       "thumb": "./src/assets/icons/srvt-1.avif"
     },
     { 
       "id": 2,
       "categoria": 1,
-      "preco": 100.00,
+      "preco": 170.00,
       "thumb": "./src/assets/icons/srvt-12.png"
     },
     { 
@@ -29,120 +29,97 @@
     { 
       "id": 4,
       "categoria": 1,
-      "preco": 50.00,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "preco": 170.00,
+      "thumb": "./src/assets/icons/srvt-2.jpg"
     },
     { 
       "id": 5,
       "categoria": 1,
-      "preco": 100.00,
-      "thumb": "./src/assets/icons/srvt-12.png"
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-9.png"
     },
     { 
       "id": 6,
       "categoria": 1,
       "preco": 150.00,
-      "thumb": "./src/assets/icons/srvt-14.webp"
+      "thumb": "./src/assets/icons/srvt-10.png"
     },
     { 
       "id": 7,
       "categoria": 1,
-      "preco": 50.00,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-8.png"
     },
     { 
       "id": 8,
       "categoria": 1,
-      "preco": 100.00,
-      "thumb": "./src/assets/icons/srvt-12.png"
+      "preco": 150.00,
+      "thumb": "./src/assets/icons/srvt-13.webp"
     },
     { 
       "id": 9,
       "categoria": 1,
-      "preco": 150.00,
-      "thumb": "./src/assets/icons/srvt-14.webp"
+      "preco": 100.00,
+      "thumb": "./src/assets/icons/srvt-11.webp"
     },
     { 
       "id": 10,
       "categoria": 1,
       "preco": 50.00,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "thumb": "./src/assets/icons/srvt-5.jpg"
     },
     { 
       "id": 11,
       "categoria": 1,
-      "preco": 100.00,
-      "thumb": "./src/assets/icons/srvt-12.png"
+      "preco": 25.00,
+      "thumb": "./src/assets/icons/srvt-4.jpg"
     },
     { 
       "id": 12,
       "categoria": 1,
-      "preco": 150.00,
-      "thumb": "./src/assets/icons/srvt-14.webp"
+      "preco": 200.00,
+      "thumb": "./src/assets/icons/srvt-7.webp"
     },
     { 
       "id": 13,
       "categoria": 1,
       "preco": 50.00,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "thumb": "./src/assets/icons/srvt-3.jpg"
     },
     { 
       "id": 14,
       "categoria": 1,
       "preco": 100.00,
-      "thumb": "./src/assets/icons/srvt-12.png"
-    },
-    { 
-      "id": 15,
-      "categoria": 1,
-      "preco": 150.00,
-      "thumb": "./src/assets/icons/srvt-14.webp"
-    },
-    { 
-      "id": 16,
-      "categoria": 1,
-      "preco": 50.00,
-      "thumb": "./src/assets/icons/srvt-1.avif"
-    },
-    { 
-      "id": 17,
-      "categoria": 1,
-      "preco": 100.00,
-      "thumb": "./src/assets/icons/srvt-12.png"
-    },
-    { 
-      "id": 18,
-      "categoria": 1,
-      "preco": 150.00,
-      "thumb": "./src/assets/icons/srvt-14.webp"
-    },
-    { 
-      "id": 19,
-      "categoria": 1,
-      "preco": 50.00,
-      "thumb": "./src/assets/icons/srvt-1.avif"
-    },
-    { 
-      "id": 20,
-      "categoria": 1,
-      "preco": 100.00,
-      "thumb": "./src/assets/icons/srvt-12.png"
-    },
-    { 
-      "id": 21,
-      "categoria": 1,
-      "preco": 150.00,
-      "thumb": "./src/assets/icons/srvt-14.webp"
+      "thumb": "./src/assets/icons/srvt-6.jpg"
     }
-        
   ],
 
   "pedido": [
     { 
-      "id": 1
+      "id": 12,
+      "totalqtd": 3,
+      "totalpagamento": 350
+    }
+  ],
+
+  "itemspedido": [
+    { 
+      "id": 1,
+      "idpedido":54,
+      "thumb": "./src/assets/icons/srvt-10.png",
+      "quantidade": 1
     },
     { 
-      "id": 2
+      "id": 2,
+      "idpedido":54,
+      "thumb": "./src/assets/icons/srvt-8.png",
+      "quantidade": 1
+    },
+    { 
+      "id": 3,
+      "idpedido":54,
+      "thumb": "./src/assets/icons/srvt-11.webp",
+      "quantidade": 1
     }
   ],
 
@@ -188,7 +165,7 @@
       "sabor": 3,
       "quantidade": 1,
       "recipiente": 1,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "thumb": "./src/assets/icons/srvt-10.png"
 
     },
     { 
@@ -198,34 +175,16 @@
       "sabor": 3,
       "quantidade": 1,
       "recipiente": 1,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "thumb": "./src/assets/icons/srvt-8.png"
     },
     { 
-      "id": 2, 
+      "id": 3, 
       "idproduto": 2,
       "pedido": 1, 
       "sabor": 3,
       "quantidade": 1,
       "recipiente": 1,
-      "thumb": "./src/assets/icons/srvt-1.avif"
-    },
-    { 
-      "id": 2, 
-      "idproduto": 2,
-      "pedido": 1, 
-      "sabor": 3,
-      "quantidade": 1,
-      "recipiente": 1,
-      "thumb": "./src/assets/icons/srvt-1.avif"
-    },
-    { 
-      "id": 2, 
-      "idproduto": 2,
-      "pedido": 1, 
-      "sabor": 3,
-      "quantidade": 1,
-      "recipiente": 1,
-      "thumb": "./src/assets/icons/srvt-1.avif"
+      "thumb": "./src/assets/icons/srvt-11.webp"
     }
   ]
 }

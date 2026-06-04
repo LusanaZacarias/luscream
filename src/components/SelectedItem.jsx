@@ -25,7 +25,7 @@ function SelectedItem() {
 
         <div class="category c-1">
               <div class="category-header">
-                <span>Mini Plus</span>
+                <span>Sorvete {sel.id}</span>
               </div>
               <div class="category-desc">
                 <div class="item-img">
@@ -43,9 +43,9 @@ function SelectedItem() {
                       <span>Quantidade</span>
                     </div>
                     <div class="quantidade">
-                      <div class="qtd-btn qtd-mais"><span>+</span></div>
+                      <div class="qtd-btn qtd-mais"><span>-</span></div>
                       <div class="qtd"><span>{qtd}</span></div>
-                      <div class="qtd-btn qtd-menos"><span>-</span></div>
+                      <div class="qtd-btn qtd-menos"><span>+</span></div>
                     </div>
                   </div>
                 </div>
